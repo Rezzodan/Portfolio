@@ -1,18 +1,17 @@
-# Danil Grantsev — Security-minded Full-Stack Developer
+# Danil Grantsev — Security Analyst · Blue Team / AppSec
 
-Moving into **Application Security and SOC** after 2.5+ years building and running a production fintech platform:
-7 services on ASP.NET Core, Python and React behind Docker and Traefik. Security was part of the job — JWT auth,
-HMAC-signed callbacks, PII masking in logs, and handling production incidents on a self-hosted server.
+Home-lab projects in detection, monitoring, and incident response. Moving into **SOC and Application Security** after 2.5+ years operating a production fintech platform (Linux, Docker, Traefik, incidents under pressure).
 
-📍 Vietnam (UTC+7) · open to remote · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
+📍 Vietnam (UTC+7) · open to remote · English B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
+
+Full-Stack work experience and case studies: [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
 
 ## Resume
 
 | Role | PDF |
 |------|-----|
-| Junior Security Analyst (SOC L1) | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
-| Junior Application Security / DevSecOps | [Download](resume/Danil-Grantsev-appsec.pdf) |
-| Full-Stack Developer (.NET / Python / React) | [Download](resume/Danil-Grantsev-fullstack.pdf) |
+| Security Analyst (SOC L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
+| Application Security / DevSecOps Engineer | [Download](resume/Danil-Grantsev-appsec.pdf) |
 
 ## Highlights
 
@@ -22,21 +21,20 @@ HMAC-signed callbacks, PII masking in logs, and handling production incidents on
 | [SIEM with Wazuh](cybersecurity/SIEM/) | Web-attack detection from DVWA logs; found that default rules miss boolean SQL injection, wrote and validated a custom rule |
 | [Network IDS with Suricata](cybersecurity/ids-suricata/) | IDS on LAN and Docker interfaces, alert analysis |
 | [Incident response reports](cybersecurity/incident-response/) | Five investigations: evidence, root cause, remediation |
-| [Production platform case studies](development/) | Architecture and ownership of a real fintech system (NDA-safe, no source code) |
 
 ## Repository
 
 | Folder | Contents |
 |--------|----------|
 | [`cybersecurity/`](cybersecurity/) | Home-lab projects: detection and monitoring, incident response, audit, attack analysis |
-| [`development/`](development/) | Case studies of the production platform: core API, mini apps, CRM, partner program, infra |
 | [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 of 8 courses), Stepik C |
-| [`resume/`](resume/) | Resumes for each target role |
+| [`resume/`](resume/) | Resumes for Security Analyst and Application Security roles |
+| [`development/`](development/) | Moved → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
 
 ## Stack
 
 **Security:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · OWASP Top 10 · NIST CSF · incident reporting
 
-**Development:** C# / ASP.NET Core · Python (FastAPI, Django) · React / TypeScript · React Native · PostgreSQL
+**Systems:** Linux · Docker · Traefik · Postfix / DNS · Bash · GitHub Actions
 
-**Infrastructure:** Linux · Docker · Traefik · Postfix / DNS · GitHub Actions · Bash
+**Background:** C# / ASP.NET Core · Python · React / TypeScript · PostgreSQL
