@@ -1,5 +1,3 @@
-> 🇷🇺 Перевод для ознакомления. Оригинал: [README.md](README.md)
-
 # Данил Гранцев — аналитик по безопасности · Blue Team / Application Security
 
 Проекты домашней лаборатории: обнаружение, мониторинг и реагирование на инциденты. Перехожу в **SOC и Application Security** после более чем 2,5 лет эксплуатации продакшн-финтех-платформы (Linux, Docker, Traefik, инциденты под давлением).
@@ -21,19 +19,19 @@
 
 | Проект | Почему это важно |
 |---------|----------------|
-| [Монитор SSH-брутфорса](cybersecurity/purplebot/README.ru.md) | Инструмент обнаружения на Python с учётом угроз, 12 тестов и CI с линтингом безопасности |
-| [SIEM на Wazuh](cybersecurity/SIEM/README.ru.md) | Обнаружение веб-атак по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил собственное правило |
-| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/README.ru.md) | IDS на интерфейсах LAN и Docker, анализ алертов |
-| [Отчёты о реагировании на инциденты](cybersecurity/incident-response/README.ru.md) | Пять расследований: доказательства, первопричина, меры по устранению |
+| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Инструмент обнаружения на Python с учётом угроз, 12 тестов и CI с линтингом безопасности |
+| [SIEM на Wazuh](cybersecurity/SIEM/) | Обнаружение веб-атак по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил собственное правило |
+| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на интерфейсах LAN и Docker, анализ алертов |
+| [Отчёты о реагировании на инциденты](cybersecurity/incident-response/) | Пять расследований: доказательства, первопричина, меры по устранению |
 
 ## Репозиторий
 
 | Папка | Содержимое |
 |--------|----------|
-| [`cybersecurity/`](cybersecurity/README.ru.md) | Домашняя лаборатория: обнаружение и мониторинг, реагирование на инциденты, аудит, анализ атак |
-| [`certificates/`](certificates/README.ru.md) | Google Cybersecurity Certificate (4 из 8 курсов), курс по C на Stepik |
+| [`cybersecurity/`](cybersecurity/) | Домашняя лаборатория: обнаружение и мониторинг, реагирование на инциденты, аудит, анализ атак |
+| [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8 курсов), курс по C на Stepik |
 | [`resume/`](resume/) | Резюме под роли Security Analyst и Application Security |
-| [`development/`](development/README.ru.md) | Перенесено → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
+| [`development/`](development/) | Перенесено → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
 
 ## Стек
 
