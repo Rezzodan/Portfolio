@@ -1,45 +1,42 @@
-# Данил Гранцев — Full-Stack-разработчик с фокусом на безопасность
+# Данил Гранцев — аналитик по безопасности · Blue Team / AppSec
 
-Перехожу в **безопасность приложений (Application Security) и SOC** после более чем 2,5 лет разработки и сопровождения
-продакшн-финтех-платформы: 7 сервисов на ASP.NET Core, Python и React в Docker за Traefik. Безопасность была частью
-работы — JWT-аутентификация, callback-запросы с HMAC-подписью, маскирование персональных данных (PII) в логах и
-обработка инцидентов в продакшене на собственном (self-hosted) сервере.
+Проекты домашней лаборатории: обнаружение, мониторинг и реагирование на инциденты. Перехожу в **SOC и Application Security** после более чем 2,5 лет эксплуатации продакшн-финтех-платформы (Linux, Docker, Traefik, инциденты под давлением).
 
-📍 Вьетнам (UTC+7) · готов к удалённой работе · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
+📍 Вьетнам (UTC+7) · готов к удалённой работе · английский B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
 
 🇬🇧 [English version](https://github.com/Rezzodan/Portfolio)
+
+Опыт Full-Stack и кейсы платформы: [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
 
 ## Резюме
 
 | Роль | На русском | English |
 |------|------------|---------|
-| Junior-аналитик по безопасности (SOC L1) | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
-| Junior-специалист по Application Security / DevSecOps | [PDF](resume/Danil-Grantsev-appsec-ru.pdf) | [PDF](resume/Danil-Grantsev-appsec.pdf) |
-| Full-Stack-разработчик (.NET / Python / React) | [PDF](resume/Danil-Grantsev-fullstack-ru.pdf) | [PDF](resume/Danil-Grantsev-fullstack.pdf) |
+| Аналитик по безопасности (SOC L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
+| Специалист по Application Security / DevSecOps | [PDF](resume/Danil-Grantsev-appsec-ru.pdf) | [PDF](resume/Danil-Grantsev-appsec.pdf) |
 
 ## Ключевые проекты
 
 | Проект | Почему это важно |
 |---------|----------------|
-| [Монитор SSH-брутфорса (перебора паролей)](cybersecurity/purplebot/) | Инструмент обнаружения на Python, спроектированный с учётом угроз, 12 тестов и CI с линтингом безопасности |
-| [SIEM на Wazuh](cybersecurity/SIEM/) | Обнаружение веб-атак по логам DVWA; выяснил, что стандартные правила пропускают логическую SQL-инъекцию, написал и проверил собственное правило |
+| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Инструмент обнаружения на Python с учётом угроз, 12 тестов и CI с линтингом безопасности |
+| [SIEM на Wazuh](cybersecurity/SIEM/) | Обнаружение веб-атак по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил собственное правило |
 | [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на интерфейсах LAN и Docker, анализ алертов |
 | [Отчёты о реагировании на инциденты](cybersecurity/incident-response/) | Пять расследований: доказательства, первопричина, меры по устранению |
-| [Кейсы продакшн-платформы](development/) | Архитектура реальной финтех-системы и ответственность за неё (ownership) — в рамках NDA, без исходного кода |
 
 ## Репозиторий
 
 | Папка | Содержимое |
 |--------|----------|
-| [`cybersecurity/`](cybersecurity/) | Проекты домашней лаборатории: обнаружение и мониторинг, реагирование на инциденты, аудит, анализ атак |
-| [`development/`](development/) | Кейсы продакшн-платформы: основной API, мини-приложения, CRM, партнёрская программа, инфраструктура |
+| [`cybersecurity/`](cybersecurity/) | Домашняя лаборатория: обнаружение и мониторинг, реагирование на инциденты, аудит, анализ атак |
 | [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8 курсов), курс по C на Stepik |
-| [`resume/`](resume/) | Резюме под каждую целевую роль |
+| [`resume/`](resume/) | Резюме под роли Security Analyst и Application Security |
+| [`development/`](development/) | Перенесено → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
 
 ## Стек
 
-**Безопасность:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · OWASP Top 10 · NIST CSF · составление отчётов об инцидентах
+**Безопасность:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · OWASP Top 10 · NIST CSF · отчёты об инцидентах
 
-**Разработка:** C# / ASP.NET Core · Python (FastAPI, Django) · React / TypeScript · React Native · PostgreSQL
+**Системы:** Linux · Docker · Traefik · Postfix / DNS · Bash · GitHub Actions
 
-**Инфраструктура:** Linux · Docker · Traefik · Postfix / DNS · GitHub Actions · Bash
+**Бэкграунд:** C# / ASP.NET Core · Python · React / TypeScript · PostgreSQL
