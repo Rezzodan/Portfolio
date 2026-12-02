@@ -1,4 +1,4 @@
-# Danil Grantsev — Security Analyst · Blue Team / AppSec
+# Danil Grantsev — Security Analyst · Blue Team / Application Security
 
 Home-lab projects in detection, monitoring, and incident response. Moving into **SOC and Application Security** after 2.5+ years operating a production fintech platform (Linux, Docker, Traefik, incidents under pressure).
 
@@ -11,7 +11,7 @@ Full-Stack work experience and case studies: [fullstack-portfolio](https://githu
 | Role | PDF |
 |------|-----|
 | Security Analyst (SOC L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
-| Application Security / DevSecOps Engineer | [Download](resume/Danil-Grantsev-appsec.pdf) |
+| Application Security Engineer | [Download](resume/Danil-Grantsev-appsec.pdf) |
 
 ## Highlights
 
