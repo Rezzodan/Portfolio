@@ -1,12 +1,14 @@
 # Данил Гранцев — аналитик по безопасности · Blue Team / Application Security
 
-Проекты домашней лаборатории: обнаружение, мониторинг и реагирование на инциденты. Перехожу в **SOC и Application Security** после более чем 2,5 лет эксплуатации продакшн-финтех-платформы (Linux, Docker, Traefik, инциденты под давлением).
+Инженер по инфраструктуре с фокусом на безопасность. **Почти 3 года** end-to-end сопровождения финтех-платформы в продакшене.
+Перехожу в **SOC L1 / Blue Team** (и Application Security): Linux, Docker, реагирование на инциденты, защита PII —
+плюс домашняя лаборатория для threat detection (Wazuh SIEM, Suricata IDS, IR-отчёты).
 
 📍 Вьетнам (UTC+7) · готов к удалённой работе · английский B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
 
 🇬🇧 [English version](https://github.com/Rezzodan/Portfolio)
 
-Опыт Full-Stack и кейсы платформы: [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
+Кейсы Full-Stack (отдельный трек): [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
 
 ## Резюме
 
@@ -15,28 +17,32 @@
 | Аналитик по безопасности (SOC L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
 | Специалист по Application Security | [PDF](resume/Danil-Grantsev-appsec-ru.pdf) | [PDF](resume/Danil-Grantsev-appsec.pdf) |
 
-## Ключевые проекты
+## Домашняя лаборатория и threat detection
 
 | Проект | Почему это важно |
 |---------|----------------|
-| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Инструмент обнаружения на Python с учётом угроз, 12 тестов и CI с линтингом безопасности |
-| [SIEM на Wazuh](cybersecurity/SIEM/) | Обнаружение веб-атак по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил собственное правило |
-| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на интерфейсах LAN и Docker, анализ алертов |
-| [Отчёты о реагировании на инциденты](cybersecurity/incident-response/) | Пять расследований: доказательства, первопричина, меры по устранению |
+| [SIEM на Wazuh](cybersecurity/SIEM/) | Детекция по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил своё правило в `wazuh-logtest` |
+| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на LAN и Docker; разбор алертов в Wireshark / tcpdump |
+| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Детекция на Python с GeoIP, Telegram, тестами и CI |
+| [Отчёты об инцидентах](cybersecurity/incident-response/) | 5+ расследований (DoS, brute force, DNS): доказательства, первопричина, remediation · NIST CSF |
+
+## Прод-бэкграунд по безопасности
+
+Из роли на финтех-платформе (см. резюме): эксплуатация **7 сервисов** на self-hosted Linux, **7+ инцидентов** в продакшене, защита PII (маскирование логов, HMAC-вебхуки, JWT API), снижение business-logic рисков в CRM-автоматизации.
 
 ## Репозиторий
 
 | Папка | Содержимое |
 |--------|----------|
-| [`cybersecurity/`](cybersecurity/) | Домашняя лаборатория: обнаружение и мониторинг, реагирование на инциденты, аудит, анализ атак |
-| [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8 курсов), курс по C на Stepik |
-| [`resume/`](resume/) | Резюме под роли Security Analyst и Application Security |
+| [`cybersecurity/`](cybersecurity/) | Домашняя лаборатория: detection, IR, аудит, анализ атак |
+| [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8), Stepik C |
+| [`resume/`](resume/) | Резюме Security Analyst и Application Security |
 | [`development/`](development/) | Перенесено → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
 
 ## Стек
 
-**Безопасность:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · OWASP Top 10 · NIST CSF · отчёты об инцидентах
+**Security & Blue Team:** Wazuh SIEM · Suricata IDS · Wireshark · tcpdump · Nmap · IR · NIST CSF · OWASP Top 10
 
-**Системы:** Linux · Docker · Traefik · Postfix / DNS · Bash · GitHub Actions
+**Infrastructure & Ops:** Linux · Docker · Traefik · TLS · DNS · Postfix / SPF / DKIM · Bash · GitHub Actions
 
-**Бэкграунд:** C# / ASP.NET Core · Python · React / TypeScript · PostgreSQL
+**Development background:** Python · C# / ASP.NET Core · TypeScript / React · PostgreSQL
