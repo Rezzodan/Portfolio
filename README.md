@@ -1,10 +1,12 @@
 # Danil Grantsev — Security Analyst · Blue Team / Application Security
 
-Home-lab projects in detection, monitoring, and incident response. Moving into **SOC and Application Security** after 2.5+ years operating a production fintech platform (Linux, Docker, Traefik, incidents under pressure).
+Security-focused infrastructure engineer with **nearly 3 years** running a production fintech platform end-to-end.
+Transitioning to **SOC L1 / Blue Team** (and Application Security) with hands-on Linux, Docker, incident response and
+PII protection — plus a home lab for threat detection (Wazuh SIEM, Suricata IDS, IR reports).
 
 📍 Vietnam (UTC+7) · open to remote · English B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
 
-Full-Stack work experience and case studies: [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
+Full-Stack case studies (separate track): [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
 
 ## Resume
 
@@ -13,14 +15,18 @@ Full-Stack work experience and case studies: [fullstack-portfolio](https://githu
 | Security Analyst (SOC L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
 | Application Security Engineer | [Download](resume/Danil-Grantsev-appsec.pdf) |
 
-## Highlights
+## Security home lab & threat detection
 
 | Project | Why it matters |
 |---------|----------------|
-| [SSH brute-force monitor](cybersecurity/purplebot/) | Detection tool in Python with a threat-aware design, 12 tests and CI with security linting |
-| [SIEM with Wazuh](cybersecurity/SIEM/) | Web-attack detection from DVWA logs; found that default rules miss boolean SQL injection, wrote and validated a custom rule |
-| [Network IDS with Suricata](cybersecurity/ids-suricata/) | IDS on LAN and Docker interfaces, alert analysis |
-| [Incident response reports](cybersecurity/incident-response/) | Five investigations: evidence, root cause, remediation |
+| [SIEM with Wazuh](cybersecurity/SIEM/) | DVWA web-log detection; default rules missed boolean SQL injection — wrote and validated a custom rule in `wazuh-logtest` |
+| [Network IDS with Suricata](cybersecurity/ids-suricata/) | IDS on LAN and Docker interfaces; alert analysis with Wireshark / tcpdump |
+| [SSH brute-force monitor](cybersecurity/purplebot/) | Python detection tool with GeoIP, Telegram alerts, tests and CI |
+| [Incident response reports](cybersecurity/incident-response/) | 5+ investigations (DoS, brute force, DNS): evidence, root cause, remediation · NIST CSF |
+
+## Production security background
+
+From the fintech platform role (see resumes): operated **7 services** on self-hosted Linux, resolved **7+ production incidents**, secured PII (log masking, HMAC webhooks, JWT APIs), and mitigated business-logic flaws in CRM automation.
 
 ## Repository
 
@@ -33,8 +39,8 @@ Full-Stack work experience and case studies: [fullstack-portfolio](https://githu
 
 ## Stack
 
-**Security:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · OWASP Top 10 · NIST CSF · incident reporting
+**Security & Blue Team:** Wazuh SIEM · Suricata IDS · Wireshark · tcpdump · Nmap · incident response · NIST CSF · OWASP Top 10
 
-**Systems:** Linux · Docker · Traefik · Postfix / DNS · Bash · GitHub Actions
+**Infrastructure & Ops:** Linux · Docker · Traefik · TLS · DNS · Postfix / SPF / DKIM · Bash · GitHub Actions
 
-**Background:** C# / ASP.NET Core · Python · React / TypeScript · PostgreSQL
+**Development background:** Python · C# / ASP.NET Core · TypeScript / React · PostgreSQL
