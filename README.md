@@ -1,48 +1,53 @@
-# Данил Гранцев — аналитик по безопасности · Blue Team / Application Security
+# Данил Гранцев — SOC Analyst (L1) · Blue Team
 
-Инженер по инфраструктуре с фокусом на безопасность. **Почти 3 года** end-to-end сопровождения финтех-платформы в продакшене.
-Перехожу в **SOC L1 / Blue Team** (и Application Security): Linux, Docker, реагирование на инциденты, защита PII —
-плюс домашняя лаборатория для threat detection (Wazuh SIEM, Suricata IDS, IR-отчёты).
+Специалист по информационной безопасности: мониторинг и триаж событий безопасности, реагирование на инциденты,
+правила детекта в SIEM (Wazuh) и сетевой IDS (Suricata). **Почти 3 года** отвечаю за безопасность продакшен-платформы
+в финтехе, которая обрабатывает персональные и финансовые данные клиентов.
 
-📍 Вьетнам (UTC+7) · готов к удалённой работе · английский B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
+📍 Вьетнам · удалённо · английский B2 · Telegram [@rezzodan](https://t.me/rezzodan) · malooyy6@gmail.com
 
 🇬🇧 [English version](https://github.com/Rezzodan/Portfolio)
-
-Кейсы Full-Stack (отдельный трек): [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
 
 ## Резюме
 
 | Роль | На русском | English |
 |------|------------|---------|
-| Аналитик по безопасности (SOC L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
-| Специалист по Application Security | [PDF](resume/Danil-Grantsev-appsec-ru.pdf) | [PDF](resume/Danil-Grantsev-appsec.pdf) |
+| SOC Analyst (L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
 
-## Домашняя лаборатория и threat detection
+## Security Operations Lab
 
-| Проект | Почему это важно |
+| Проект | Что показывает |
 |---------|----------------|
-| [SIEM на Wazuh](cybersecurity/SIEM/) | Детекция по логам DVWA; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил своё правило в `wazuh-logtest` |
-| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на LAN и Docker; разбор алертов в Wireshark / tcpdump |
-| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Детекция на Python с GeoIP, Telegram, тестами и CI |
-| [Отчёты об инцидентах](cybersecurity/incident-response/) | 5+ расследований (DoS, brute force, DNS): доказательства, первопричина, remediation · NIST CSF |
+| [SIEM на Wazuh](cybersecurity/SIEM/) | Детекция по веб-логам; стандартные правила пропускали логическую SQL-инъекцию — написал и проверил своё правило в `wazuh-logtest` |
+| [Сетевая IDS на Suricata](cybersecurity/ids-suricata/) | IDS на LAN и Docker; разбор алертов в Wireshark / tcpdump, решения по тюнингу |
+| [Монитор SSH-брутфорса](cybersecurity/purplebot/) | Автоматизация детекта на Python: пороги, GeoIP, алерты в Telegram, тесты и CI |
+| [Отчёты об инцидентах](cybersecurity/incident-response/) | 5 расследований (DoS, brute force, DNS): доказательства, первопричина, remediation · NIST CSF |
 
-## Прод-бэкграунд по безопасности
+## Безопасность в продакшене
 
-Из роли на финтех-платформе (см. резюме): эксплуатация **7 сервисов** на self-hosted Linux, **7+ инцидентов** в продакшене, защита PII (маскирование логов, HMAC-вебхуки, JWT API), снижение business-logic рисков в CRM-автоматизации.
+Software Engineer (Security & Infrastructure) в финтехе с марта 2024:
+
+- **7+ критичных инцидентов** разобрано и закрыто: анализ логов, первопричина, восстановление, runbooks
+- **Защита персональных данных** — паспорта и кредитные истории: маскирование PII в логах, секреты вне кода
+- **Разграничение доступа** между 4 контурами пользователей на 7 сервисах, периметр за Traefik с TLS
+- **Безопасная обработка недоверенных файлов** до попадания в CRM; hardening Linux / Docker; SPF / DKIM
 
 ## Репозиторий
 
 | Папка | Содержимое |
 |--------|----------|
-| [`cybersecurity/`](cybersecurity/) | Домашняя лаборатория: detection, IR, аудит, анализ атак |
+| [`cybersecurity/`](cybersecurity/) | Лаборатория: детект, IR, аудит, анализ атак |
 | [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8), Stepik C |
-| [`resume/`](resume/) | Резюме Security Analyst и Application Security |
-| [`development/`](development/) | Перенесено → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
+| [`resume/`](resume/) | Резюме SOC Analyst (L1) на русском и английском |
 
 ## Стек
 
-**Security & Blue Team:** Wazuh SIEM · Suricata IDS · Wireshark · tcpdump · Nmap · IR · NIST CSF · OWASP Top 10
+**SOC:** триаж алертов · анализ логов · корреляция событий · тюнинг правил и снижение false positive · эскалация · IR-отчёты
 
-**Infrastructure & Ops:** Linux · Docker · Traefik · TLS · DNS · Postfix / SPF / DKIM · Bash · GitHub Actions
+**SIEM / IDS / анализ:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · Kali Linux · Metasploitable 2 · DVWA
 
-**Development background:** Python · C# / ASP.NET Core · TypeScript / React · PostgreSQL
+**Фреймворки:** MITRE ATT&CK · NIST CSF · OWASP Top 10 · PCI DSS · GDPR · SOC 2
+
+**Сети:** TCP/IP · DNS · HTTP(S) · TLS · SMTP (SPF / DKIM)
+
+**Инфраструктура и DevSecOps:** Linux · Docker · Traefik · PostgreSQL · GitHub Actions · управление секретами · Python · Bash
