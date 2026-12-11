@@ -26,5 +26,5 @@ Topics: C, algorithms, data structures, problem solving.
 
 ## Self-directed practice
 
-A home-lab program covering QEMU, Nmap, Wireshark, DVWA, Wazuh SIEM and Suricata. No certificate — the results are
+Practice on an isolated stand covering QEMU, Nmap, Wireshark, DVWA, Wazuh SIEM and Suricata. No certificate — the results are
 documented as [hands-on labs](../cybersecurity/).

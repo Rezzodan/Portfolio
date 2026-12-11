@@ -144,7 +144,7 @@ Full output: [default rules](detection-gap/logtest-default-rules.txt) ·
 
 **False positives.** The whole DVWA access log (100 lines over two days) plus five benign URLs with apostrophes
 ([`benign-urls.log`](detection-gap/benign-urls.log): `o'reilly`, `don't`, `rock'n'roll`, `O'Brien and Smith`,
-`status=active and type=order`) — the new rules fired on exactly the 6 SQL injection requests and nothing else.
+`status=active and type=order`) — the new rules matched the SQL injection requests in that log and nothing else. The saved sample used for `wazuh-logtest` contains 4 SQL injection requests and 2 XSS requests.
 
 **Limits.** The rule covers quoted tautologies. It does not cover numeric ones (`1 OR 1=1`), comment-based payloads
 (`admin'--`), POST bodies (they are not in access logs) or heavy obfuscation — those need a WAF or

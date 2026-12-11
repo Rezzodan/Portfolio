@@ -1,6 +1,6 @@
 # 🛡️ Cybersecurity Labs
 
-Hands-on security work in an isolated home lab. Focus: **detection and
+Hands-on security work in an isolated lab environment. Focus: **detection and
 response** (Blue Team), with attack practice used to understand what the alerts mean.
 
 **Lab environment:** Kali Linux workstation, Metasploitable 2 in QEMU, DVWA in Docker, Wazuh SIEM in Docker,
