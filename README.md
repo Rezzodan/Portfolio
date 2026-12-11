@@ -1,46 +1,51 @@
-# Danil Grantsev — Security Analyst · Blue Team / Application Security
+# Danil Grantsev — SOC Analyst (L1) · Blue Team
 
-Security-focused infrastructure engineer with **nearly 3 years** running a production fintech platform end-to-end.
-Transitioning to **SOC L1 / Blue Team** (and Application Security) with hands-on Linux, Docker, incident response and
-PII protection — plus a home lab for threat detection (Wazuh SIEM, Suricata IDS, IR reports).
+Information security specialist: security monitoring and alert triage, incident response, detection rules in a SIEM
+(Wazuh) and network IDS (Suricata). For **nearly 3 years** responsible for the security of a production fintech
+platform that processes clients' personal and financial data.
 
-📍 Vietnam (UTC+7) · open to remote · English B1 · [Telegram](https://t.me/rezzodan) · malooyy6@gmail.com
-
-Full-Stack case studies (separate track): [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio)
+📍 Vietnam · Remote · English B2 · Telegram [@rezzodan](https://t.me/rezzodan) · malooyy6@gmail.com
 
 ## Resume
 
 | Role | PDF |
 |------|-----|
-| Security Analyst (SOC L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
-| Application Security Engineer | [Download](resume/Danil-Grantsev-appsec.pdf) |
+| SOC Analyst (L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
 
-## Security home lab & threat detection
+## Security Operations Lab
 
-| Project | Why it matters |
-|---------|----------------|
-| [SIEM with Wazuh](cybersecurity/SIEM/) | DVWA web-log detection; default rules missed boolean SQL injection — wrote and validated a custom rule in `wazuh-logtest` |
-| [Network IDS with Suricata](cybersecurity/ids-suricata/) | IDS on LAN and Docker interfaces; alert analysis with Wireshark / tcpdump |
-| [SSH brute-force monitor](cybersecurity/purplebot/) | Python detection tool with GeoIP, Telegram alerts, tests and CI |
-| [Incident response reports](cybersecurity/incident-response/) | 5+ investigations (DoS, brute force, DNS): evidence, root cause, remediation · NIST CSF |
+| Project | What it shows |
+|---------|---------------|
+| [SIEM with Wazuh](cybersecurity/SIEM/) | Web-log detection; default rules missed boolean SQL injection — wrote and validated a custom rule in `wazuh-logtest` |
+| [Network IDS with Suricata](cybersecurity/ids-suricata/) | IDS on LAN and Docker interfaces; alert analysis in Wireshark / tcpdump, tuning decisions |
+| [SSH brute-force monitor](cybersecurity/purplebot/) | Detection automation in Python: thresholds, GeoIP, Telegram alerts, tests and CI |
+| [Incident response reports](cybersecurity/incident-response/) | 5 investigations (DoS, brute force, DNS): evidence, root cause, remediation · NIST CSF |
 
-## Production security background
+## Production security
 
-From the fintech platform role (see resumes): operated **7 services** on self-hosted Linux, resolved **7+ production incidents**, secured PII (log masking, HMAC webhooks, JWT APIs), and mitigated business-logic flaws in CRM automation.
+Software Engineer (Security & Infrastructure) in fintech since March 2024:
+
+- **7+ critical incidents** investigated and resolved: log analysis, root cause, recovery, runbooks
+- **Personal data protection** — passports and credit histories: PII masking in logs, secrets kept out of code
+- **Access separation** between 4 user domains across 7 services, perimeter behind Traefik with TLS
+- **Safe handling of untrusted files** before they reach the CRM; Linux / Docker hardening; SPF / DKIM
 
 ## Repository
 
 | Folder | Contents |
 |--------|----------|
-| [`cybersecurity/`](cybersecurity/) | Home-lab projects: detection and monitoring, incident response, audit, attack analysis |
+| [`cybersecurity/`](cybersecurity/) | Lab work: detection, incident response, audit, attack analysis |
 | [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 of 8 courses), Stepik C |
-| [`resume/`](resume/) | Resumes for Security Analyst and Application Security roles |
-| [`development/`](development/) | Moved → [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
+| [`resume/`](resume/) | SOC Analyst (L1) resume |
 
 ## Stack
 
-**Security & Blue Team:** Wazuh SIEM · Suricata IDS · Wireshark · tcpdump · Nmap · incident response · NIST CSF · OWASP Top 10
+**SOC:** alert triage · log analysis · event correlation · rule tuning and false-positive reduction · escalation · incident reports
 
-**Infrastructure & Ops:** Linux · Docker · Traefik · TLS · DNS · Postfix / SPF / DKIM · Bash · GitHub Actions
+**SIEM / IDS / analysis:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · Kali Linux · Metasploitable 2 · DVWA
 
-**Development background:** Python · C# / ASP.NET Core · TypeScript / React · PostgreSQL
+**Frameworks:** MITRE ATT&CK · NIST CSF · OWASP Top 10 · PCI DSS · GDPR · SOC 2
+
+**Networking:** TCP/IP · DNS · HTTP(S) · TLS · SMTP (SPF / DKIM)
+
+**Infrastructure & DevSecOps:** Linux · Docker · Traefik · PostgreSQL · GitHub Actions · secrets management · Python · Bash
