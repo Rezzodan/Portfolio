@@ -25,6 +25,7 @@ platform that processes clients' personal and financial data.
 
 Software Engineer (Security & Infrastructure) in fintech since March 2024:
 
+- **Production security monitoring:** deploying Wazuh SIEM and Suricata IDS with detection rules validated in the lab
 - **7+ critical incidents** investigated and resolved: log analysis, root cause, recovery, runbooks
 - **Personal data protection** — passports and credit histories: PII masking in logs, secrets kept out of code
 - **Access separation** between 4 user domains across 7 services, perimeter behind Traefik with TLS
