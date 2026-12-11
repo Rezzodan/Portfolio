@@ -10,9 +10,9 @@
 
 ## Резюме
 
-| Роль | На русском | English |
-|------|------------|---------|
-| SOC Analyst (L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) | [PDF](resume/Danil-Grantsev-soc-analyst.pdf) |
+| Роль | Резюме |
+|------|--------|
+| SOC Analyst (L1) · Blue Team | [PDF](resume/Danil-Grantsev-soc-analyst-ru.pdf) |
 
 ## Практика детекта
 
@@ -38,7 +38,7 @@ Software Engineer (Security & Infrastructure) в финтехе с марта 20
 |--------|----------|
 | [`cybersecurity/`](cybersecurity/) | Практика детекта, разборы инцидентов, аудит, анализ атак |
 | [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8) |
-| [`resume/`](resume/) | Резюме SOC Analyst (L1) на русском и английском |
+| [`resume/`](resume/) | Резюме SOC Analyst (L1) |
 
 ## Стек
 
