@@ -35,7 +35,7 @@ Software Engineer (Security & Infrastructure) in fintech since March 2024:
 | Folder | Contents |
 |--------|----------|
 | [`cybersecurity/`](cybersecurity/) | Detection practice, incident notes, audit, attack analysis |
-| [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 of 8 courses) |
+| [`certificates/`](certificates/) | Google Cybersecurity Certificate (5 of 8 courses) |
 | [`resume/`](resume/) | SOC Analyst (L1) resume |
 
 ## Stack

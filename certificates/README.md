@@ -2,7 +2,7 @@
 
 ## Google Cybersecurity Professional Certificate — Coursera
 
-**Status:** in progress — 4 of 8 courses completed, course 5 next.
+**Status:** in progress — 5 of 8 courses completed, course 6 next.
 
 | # | Course | Status | Key skills |
 |---|--------|--------|------------|
@@ -10,8 +10,9 @@
 | 2 | Play It Safe: Manage Security Risks | ✅ [Certificate](google-cybersecurity/2-play-it-safe-manage-security-risks.pdf) | Risk management, frameworks and controls, SIEM tools, playbooks |
 | 3 | Connect and Protect: Networks and Network Security | ✅ [Certificate](google-cybersecurity/3-connect-and-protect-networks.pdf) | TCP/IP, network attacks (DoS, SYN / ICMP flood), OS and network hardening |
 | 4 | Tools of the Trade: Linux and SQL | ✅ [Certificate](google-cybersecurity/4-tools-of-the-trade-linux-and-sql.pdf) · [Verify](https://coursera.org/verify/HA7QIWMN15VT) | Bash, file permissions, SQL queries for security data |
-| 5 | Assets, Threats, and Vulnerabilities | ⏳ Next | Asset inventory, threat modeling, vulnerability management |
-| 6–8 | Detection & response · Python automation · Job readiness | ⏳ Planned | |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ [Certificate](google-cybersecurity/5-assets-threats-and-vulnerabilities.pdf) · [Verify](https://coursera.org/verify/G489RA271W4J) | Asset inventory, threat modeling, vulnerability management |
+| 6 | Sound the Alarm: Detection and Response | ⏳ Next | Detection and response |
+| 7–8 | Python automation · Job readiness | ⏳ Planned | |
 
 Practical work from these courses: [incident reports](../cybersecurity/incident-response/) and the
 [Botium Toys security audit](../cybersecurity/audit/).
