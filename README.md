@@ -37,7 +37,7 @@ Software Engineer (Security & Infrastructure) в финтехе с марта 20
 | Папка | Содержимое |
 |--------|----------|
 | [`cybersecurity/`](cybersecurity/) | Практика детекта, разборы инцидентов, аудит, анализ атак |
-| [`certificates/`](certificates/) | Google Cybersecurity Certificate (4 из 8) |
+| [`certificates/`](certificates/) | Google Cybersecurity Certificate (5 из 8) |
 | [`resume/`](resume/) | Резюме SOC Analyst (L1) |
 
 ## Стек

@@ -2,7 +2,7 @@
 
 ## Google Cybersecurity Professional Certificate — Coursera
 
-**Статус:** в процессе — пройдено 4 из 8 курсов, дальше курс 5.
+**Статус:** в процессе — пройдено 5 из 8 курсов, дальше курс 6.
 
 | # | Курс | Статус | Ключевые навыки |
 |---|--------|--------|------------|
@@ -10,8 +10,9 @@
 | 2 | Play It Safe: Manage Security Risks | ✅ [Сертификат](google-cybersecurity/2-play-it-safe-manage-security-risks.pdf) | Управление рисками, фреймворки и меры контроля, SIEM-инструменты, плейбуки |
 | 3 | Connect and Protect: Networks and Network Security | ✅ [Сертификат](google-cybersecurity/3-connect-and-protect-networks.pdf) | TCP/IP, сетевые атаки (DoS, SYN- / ICMP-флуд), харденинг (усиление защиты) ОС и сети |
 | 4 | Tools of the Trade: Linux and SQL | ✅ [Сертификат](google-cybersecurity/4-tools-of-the-trade-linux-and-sql.pdf) · [Проверить](https://coursera.org/verify/HA7QIWMN15VT) | Bash, права доступа к файлам, SQL-запросы к данным безопасности |
-| 5 | Assets, Threats, and Vulnerabilities | ⏳ Следующий | Инвентаризация активов, моделирование угроз, управление уязвимостями |
-| 6–8 | Обнаружение и реагирование · Автоматизация на Python · Подготовка к трудоустройству | ⏳ Запланировано | |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ [Сертификат](google-cybersecurity/5-assets-threats-and-vulnerabilities.pdf) · [Проверить](https://coursera.org/verify/G489RA271W4J) | Инвентаризация активов, моделирование угроз, управление уязвимостями |
+| 6 | Sound the Alarm: Detection and Response | ⏳ Следующий | Обнаружение и реагирование |
+| 7–8 | Автоматизация на Python · Подготовка к трудоустройству | ⏳ Запланировано | |
 
 Практические работы по этим курсам: [отчёты об инцидентах](../cybersecurity/incident-response/) и
 [аудит безопасности Botium Toys](../cybersecurity/audit/).
