@@ -1,8 +1,8 @@
-# Danil Grantsev — SOC Analyst (L1) · Blue Team
+# Danil Grantsev — SOC Analyst · Blue Team
 
 Information security specialist: security monitoring and alert triage, incident response, detection rules in a SIEM
-(Wazuh) and network IDS (Suricata). Since March 2024 (about 2 years 9 months) working with a production fintech
-platform that processes clients' personal and financial data.
+(Wazuh) and network IDS (Suricata). Since March 2024 working on a fintech platform (10,000+ clients, 1,500+ partners)
+that processes personal data and credit histories.
 
 📍 Vietnam · Remote · English B2 · Telegram [@rezzodan](https://t.me/rezzodan) · malooyy6@gmail.com
 
@@ -10,7 +10,7 @@ platform that processes clients' personal and financial data.
 
 | Role | PDF |
 |------|-----|
-| SOC Analyst (L1) · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
+| SOC Analyst · Blue Team | [Download](resume/Danil-Grantsev-soc-analyst.pdf) |
 
 ## Detection practice
 
@@ -23,29 +23,34 @@ platform that processes clients' personal and financial data.
 
 ## Production work
 
-Software Engineer (Security & Infrastructure) in fintech since March 2024:
+Information Security Specialist (SOC, Blue Team, Security & Infrastructure) in fintech since March 2024:
 
-- **7+ production incidents** investigated and resolved: log analysis, root cause, recovery, runbooks
-- **Personal data protection** — passports and credit histories: PII masking in logs, secrets kept out of code
-- **Access separation** between 4 user domains across 7 services, perimeter behind Traefik with TLS
-- **Safe handling of untrusted files** before they reach the CRM; Linux / Docker hardening; SPF / DKIM
+- **Incident triage and investigation** across Linux, Docker, Traefik and database logs: from alert verification to root cause and recovery
+- **Wazuh SIEM tuning** guided by MITRE ATT&CK: custom decoders and correlation rules for web attacks
+- **Network traffic analysis:** verifying Suricata alerts in Wireshark and tcpdump
+- **Automation and response:** Python SSH brute-force monitoring, a knowledge base and playbooks for common incidents
+- **Access segmentation** for 4 role-based domains across 7 services, single Traefik gateway with TLS 1.2/1.3
+- **Data protection:** masking of sensitive data, secrets stored in environment variables
+- **Web and API security:** validation of incoming files before CRM upload, verification of webhooks and sessions
+- **Infrastructure:** Linux hardening, Docker isolation, PostgreSQL backups, SPF / DKIM / DMARC
+- **Third-party risk reduction:** migrated the partner domain from two SaaS solutions to internal services
 
 ## Repository
 
 | Folder | Contents |
 |--------|----------|
 | [`cybersecurity/`](cybersecurity/) | Detection practice, incident notes, audit, attack analysis |
-| [`certificates/`](certificates/) | Google Cybersecurity Certificate (6 of 8 courses) |
-| [`resume/`](resume/) | SOC Analyst (L1) resume |
+| [`certificates/`](certificates/) | Google Cybersecurity Certificate (6 of 9 courses) |
+| [`resume/`](resume/) | SOC Analyst resume |
 
 ## Stack
 
-**SOC:** alert triage · log analysis · event correlation · rule tuning · incident reports
+**SOC:** alert triage · log analysis · incident investigation · rule tuning · playbooks
 
 **SIEM / IDS / analysis:** Wazuh · Suricata · Wireshark · tcpdump · Nmap · Kali Linux · Metasploitable 2 · DVWA
 
 **Frameworks:** MITRE ATT&CK · NIST CSF · OWASP Top 10
 
-**Networking:** TCP/IP · DNS · HTTP(S) · TLS · SMTP (SPF / DKIM)
+**Networking:** TCP/IP · DNS · HTTP(S) · TLS · SMTP (SPF / DKIM / DMARC)
 
-**Infrastructure:** Linux · Docker · Traefik · PostgreSQL · GitHub Actions · secrets management · Python · Bash
+**Infrastructure:** Linux · Debian · Docker · Traefik · PostgreSQL · CI/CD · GitHub Actions · secrets management · Python · Bash · SQL
