@@ -2,7 +2,7 @@
 
 ## Google Cybersecurity Professional Certificate — Coursera
 
-**Статус:** в процессе — пройдено 6 из 8 курсов, дальше курс 7.
+**Статус:** в процессе — пройдено 6 из 9 курсов, дальше курс 7.
 
 | # | Курс | Статус | Ключевые навыки |
 |---|--------|--------|------------|
@@ -13,7 +13,8 @@
 | 5 | Assets, Threats, and Vulnerabilities | ✅ [Сертификат](google-cybersecurity/5-assets-threats-and-vulnerabilities.pdf) · [Проверить](https://coursera.org/verify/G489RA271W4J) | Инвентаризация активов, моделирование угроз, управление уязвимостями |
 | 6 | Sound the Alarm: Detection and Response | ✅ [Сертификат](google-cybersecurity/6-sound-the-alarm-detection-and-response.pdf) · [Проверить](https://coursera.org/verify/DB1ZFK79I56O) | Жизненный цикл реагирования на инциденты, анализ сетевого трафика, IDS и SIEM |
 | 7 | Automate Cybersecurity Tasks with Python | ⏳ Следующий | Автоматизация на Python |
-| 8 | Подготовка к трудоустройству | ⏳ Запланировано | |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Запланировано | Подготовка к трудоустройству |
+| 9 | Accelerate Your Job Search with AI | ⏳ Запланировано | Поиск работы с помощью ИИ |
 
 Практические работы по этим курсам: [отчёты об инцидентах](../cybersecurity/incident-response/) и
 [аудит безопасности Botium Toys](../cybersecurity/audit/).
