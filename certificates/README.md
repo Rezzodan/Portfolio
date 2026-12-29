@@ -2,7 +2,7 @@
 
 ## Google Cybersecurity Professional Certificate — Coursera
 
-**Статус:** в процессе — пройдено 5 из 8 курсов, дальше курс 6.
+**Статус:** в процессе — пройдено 6 из 8 курсов, дальше курс 7.
 
 | # | Курс | Статус | Ключевые навыки |
 |---|--------|--------|------------|
@@ -11,8 +11,9 @@
 | 3 | Connect and Protect: Networks and Network Security | ✅ [Сертификат](google-cybersecurity/3-connect-and-protect-networks.pdf) | TCP/IP, сетевые атаки (DoS, SYN- / ICMP-флуд), харденинг (усиление защиты) ОС и сети |
 | 4 | Tools of the Trade: Linux and SQL | ✅ [Сертификат](google-cybersecurity/4-tools-of-the-trade-linux-and-sql.pdf) · [Проверить](https://coursera.org/verify/HA7QIWMN15VT) | Bash, права доступа к файлам, SQL-запросы к данным безопасности |
 | 5 | Assets, Threats, and Vulnerabilities | ✅ [Сертификат](google-cybersecurity/5-assets-threats-and-vulnerabilities.pdf) · [Проверить](https://coursera.org/verify/G489RA271W4J) | Инвентаризация активов, моделирование угроз, управление уязвимостями |
-| 6 | Sound the Alarm: Detection and Response | ⏳ Следующий | Обнаружение и реагирование |
-| 7–8 | Автоматизация на Python · Подготовка к трудоустройству | ⏳ Запланировано | |
+| 6 | Sound the Alarm: Detection and Response | ✅ [Сертификат](google-cybersecurity/6-sound-the-alarm-detection-and-response.pdf) · [Проверить](https://coursera.org/verify/DB1ZFK79I56O) | Жизненный цикл реагирования на инциденты, анализ сетевого трафика, IDS и SIEM |
+| 7 | Automate Cybersecurity Tasks with Python | ⏳ Следующий | Автоматизация на Python |
+| 8 | Подготовка к трудоустройству | ⏳ Запланировано | |
 
 Практические работы по этим курсам: [отчёты об инцидентах](../cybersecurity/incident-response/) и
 [аудит безопасности Botium Toys](../cybersecurity/audit/).
